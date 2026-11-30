@@ -1,5 +1,5 @@
 import {addressLine, business, hoursText, mapsUrl, nav, socialLinks, tel, wa} from '../content';
-import {LogoMark} from './Logo';
+import {Logo} from './Logo';
 import {Clock, Facebook, Instagram, Mail, Phone, Pin, WhatsApp} from './Icons';
 
 
@@ -47,13 +47,7 @@ export function Footer() {
         {/* ---- brand + link columns ---- */}
         <div className="flex flex-wrap gap-12">
           <div className="min-w-0 flex-[1_1_340px]">
-            <div className="flex items-center gap-3">
-              <LogoMark className="size-13" />
-              <div className="leading-none">
-                <p className="display text-[20px] italic">Economic</p>
-                <p className="label mt-1 text-[10px] text-white/70">Motor spares &amp; service centre</p>
-              </div>
-            </div>
+            <Logo className="h-14 w-auto text-white" />
             <address className="mt-6 space-y-2.5 text-[14.5px] not-italic text-white/70">
               <a href={mapsUrl} target="_blank" rel="noopener" className="flex gap-3 hover:text-white">
                 <Pin className="mt-0.5 size-[18px] shrink-0 text-red-hi" />

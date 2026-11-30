@@ -2,7 +2,7 @@ import {useEffect, useRef} from 'react';
 import {business, link, nav, tel} from '../content';
 import {onFrame} from '../lib/scroll';
 import {Phone} from './Icons';
-import {LogoMark} from './Logo';
+import {Logo} from './Logo';
 
 
 /**
@@ -42,11 +42,7 @@ export function Header({path, menuOpen, onMenu}: {path: string; menuOpen: boolea
       />
       <div className="relative flex items-center gap-6 px-4 pt-4 md:px-8 md:pt-6 xl:px-12">
         <a href={link('/')} className="pointer-events-auto flex shrink-0 items-center gap-3" aria-label={`${business.name}, home`}>
-          <LogoMark className="size-11 md:size-12" />
-          <span className={`hidden leading-none transition-colors duration-500 sm:block ${menuOpen ? 'max-md:text-ink' : ''}`}>
-            <span className="display block text-[19px] italic">Economic</span>
-            <span className="label mt-1 block text-[10px] tracking-[0.14em] opacity-75">Motor spares &amp; service centre</span>
-          </span>
+          <Logo title="" className={`h-10 w-auto text-white transition-colors duration-500 md:h-12 ${menuOpen ? 'max-md:text-ink' : ''}`} />
         </a>
 
         <nav aria-label="Primary" className={`hidden flex-1 justify-center transition-opacity duration-500 xl:flex ${menuOpen ? 'pointer-events-none opacity-0' : 'pointer-events-auto'}`}>

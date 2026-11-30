@@ -22,11 +22,11 @@ Everything is in **`src/content.ts`**. Lines marked `⚠️ TODO` need your inpu
 | **Client** | Economic Motor Spares & Service Centre, 91 Belgravia Rd, Athlone, 7764. The `media/` folder next to this project holds the *Observatory* shop's flyers and logo. That is a different business, and none of its material is used here |
 | Address, phones, map pin, hours, rating | ✅ From Google Maps and directories (28 Nov 2026): 083 696 7278 / 021 696 7278; Mon–Thu 9–5, Fri 9–12 & 2:30–5, Sat 9–2:30, Sun closed; 4.0 from 152 reviews. Ask the client to confirm |
 | `whatsapp` | ⚠️ Assumed to be 083 696 7278 |
-| Logo | ⚠️ Placeholder "E" mark (`src/components/Logo.tsx`, `scripts/images.mjs`). Swap in the client's logo |
+| Logo | ✅ Redrawn from the shop sticker (`src/components/Logo.tsx`, `scripts/images.mjs`). Swap in the original vector file if the client has one |
 | Photos | ⚠️ Part drawings (`src/components/PartArt.tsx`) stand in until the client sends real shop photos |
 | `SITE_URL` | ⚠️ Placeholder domain |
 | `email`, `socials` | ⚠️ None found online; hidden until filled in |
-| `services` | Only what reviews and Google support: part finding and sourcing, delivery, in-store pickup, batteries, number plates. Add workshop or fitting services if the shop offers them |
+| `repairs`, `services` | ✅ "All types of mechanical repairs" (from the shop sticker). The repair list gives common examples; confirm them with the client |
 | `categories[].items`, `makes` | Typical items per category; trim to real stock |
 | `deals` | Empty: the Specials page shows "ask us" until real specials are added |
 

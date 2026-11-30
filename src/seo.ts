@@ -5,7 +5,7 @@
  * services and offers). Written into each prerendered HTML file at build
  * time by scripts/prerender.mjs, so it is there before any JavaScript runs.
  */
-import {SITE_URL, addressLine, business, categories, deals, faqs, services} from './content';
+import {SITE_URL, addressLine, business, categories, deals, faqs, repairs, services} from './content';
 import {deliveryFaqs} from './pages/Delivery';
 import type {Route} from './routes';
 import {routes} from './routes';
@@ -42,13 +42,13 @@ function businessNode() {
   const a = business.address;
   const sameAs = [business.socials.facebook, business.socials.instagram].filter(Boolean);
   return {
-    '@type': 'AutoPartsStore',
+    '@type': ['AutoPartsStore', 'AutoRepair'],
     '@id': BIZ,
     name: business.name,
     alternateName: business.shortName,
     slogan: business.tagline,
     description:
-      'Motor spares and service centre in Belgravia, Athlone, Cape Town: clutch kits, brakes, suspension, radiators, batteries, body parts, number plates and accessories, with part sourcing and delivery across Cape Town.',
+      'Motor spares and mechanical repairs centre in Belgravia, Athlone, Cape Town: all types of mechanical repairs, plus clutch kits, brakes, suspension, radiators, batteries, body parts, number plates and accessories, with part sourcing and delivery across Cape Town.',
     url: abs('/'),
     logo: {'@type': 'ImageObject', url: img('logo.png'), width: 320, height: 320},
     image: [img('og-image.jpg'), img('logo.png')],
@@ -78,7 +78,7 @@ function businessNode() {
       {'@type': 'City', name: 'Cape Town'},
       ...business.areaServed.map((n) => ({'@type': 'Place', name: `${n}, Cape Town`})),
     ],
-    knowsAbout: ['Car parts', 'Motor spares', 'Clutch kits', 'Brake parts', 'Car batteries', 'Radiators', 'Number plates', 'Toyota parts'],
+    knowsAbout: ['Mechanical repairs', 'Car repairs', 'Car parts', 'Motor spares', 'Clutch kits', 'Brake parts', 'Car batteries', 'Radiators', 'Number plates', 'Toyota parts'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Motor spares',
@@ -145,7 +145,7 @@ function extras(r: Route): object[] {
         service('Car part sourcing', 'Parts not in stock are sourced on request and delivered or kept for collection.', abs(r.path)),
       ];
     case '/service-centre/':
-      return services.map((s) => service(s.t, s.d, abs(r.path)));
+      return [...repairs, ...services].map((s) => service(s.t, s.d, abs(r.path)));
     case '/parts/':
       return [
         {

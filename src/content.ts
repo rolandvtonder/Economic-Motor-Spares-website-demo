@@ -24,9 +24,10 @@ export const business = {
   name: 'Economic Motor Spares & Service Centre', // ✅ Google Maps listing
   shortName: 'Economic Motor Spares',
   tagline: 'Right part. Honest advice. Delivered.',
-  /** ✅ Google Maps lists this cell number as the main contact. */
+  /** ✅ Confirmed: on the shop's own sticker, and the Google Maps listing. */
   phone: {display: '083 696 7278', tel: '+27836967278'},
-  /** ✅ Directory listings (Yellosa, NearFinder) give this landline. */
+  /** Directory listings (Yellosa, NearFinder) give this landline; it is not on
+      the shop's sticker. ⚠️ TODO: confirm it still works. */
   landline: {display: '021 696 7278', tel: '+27216967278'},
   /** ⚠️ TODO: assumed to be the cell number above. Confirm the WhatsApp line. */
   whatsapp: {display: '083 696 7278', number: '27836967278'},
@@ -112,7 +113,7 @@ export const promises = [
     to what the shop really carries. */
 export const makes = ['Toyota', 'Volkswagen', 'Nissan', 'Hyundai', 'Ford', 'Opel', 'Chevrolet', 'Mazda', 'Honda', 'Kia', 'Suzuki', 'BMW', 'Mercedes-Benz'];
 
-export type Art = 'clutch' | 'brake' | 'battery' | 'suspension' | 'radiator' | 'filter' | 'body' | 'plate' | 'van' | 'search';
+export type Art = 'clutch' | 'brake' | 'battery' | 'suspension' | 'radiator' | 'filter' | 'body' | 'plate' | 'van' | 'search' | 'wrench';
 
 export type Category = {id: string; name: string; italic: string; art: Art; body: string; items: string[]};
 
@@ -174,12 +175,23 @@ export const delivery = {
   ],
 };
 
-/** Service centre ✅ only what reviews and the Google listing support.
-    ⚠️ TODO: the name says "Service Centre". If the shop fits parts, services
-    cars or has a workshop, add those services here. */
+/** Mechanical repairs ✅ "All types of mechanical repairs" (the shop's own
+    sticker). The list below gives common examples of that.
+    ⚠️ TODO: confirm or trim the examples with the client. */
+export const repairs = [
+  {t: 'Clutch replacement', d: 'Worn or slipping clutch replaced with a complete clutch kit.'},
+  {t: 'Brakes', d: 'Pads, discs, shoes and brake repairs, so you stop safely.'},
+  {t: 'Suspension & steering', d: 'Shocks, links, bushes and steering parts repaired or replaced.'},
+  {t: 'Engine repairs', d: 'From leaks and belts to bigger engine work, diagnosed and fixed.'},
+  {t: 'Cooling system', d: 'Radiators, water pumps, thermostats and hoses, before it overheats.'},
+  {t: 'Services', d: 'Oil, filters and plugs, with quality parts from our own counter.'},
+];
+
+/** Service centre ✅ mechanical repairs (sticker), plus what reviews and the
+    Google listing support. */
 export const services = [
-  {t: 'Help finding parts', d: 'Tell us your make, model and year, or bring the old part. We find the right one.', art: 'body' as Art},
-  {t: 'Part sourcing', d: 'Not in stock? We track it down for you, so you don’t have to call around.', art: 'search' as Art},
+  {t: 'Mechanical repairs', d: 'All types of mechanical repairs, done with parts from our own counter.', art: 'wrench' as Art},
+  {t: 'Finding & sourcing parts', d: 'Tell us your make, model and year, or bring the old part. Not in stock? We track it down.', art: 'search' as Art},
   {t: 'Delivery', d: 'Pay by EFT and we deliver across Cape Town.', art: 'van' as Art},
   {t: 'In-store pickup', d: 'Order ahead on WhatsApp and collect on Belgravia Road.', art: 'filter' as Art},
   {t: 'Batteries', d: 'The right battery for your car or bakkie, matched to your vehicle.', art: 'battery' as Art},
@@ -198,6 +210,7 @@ export const faqs = [
   {q: 'Do you deliver?', a: 'Yes. Pay by EFT and we deliver across Cape Town to your home, work or mechanic. You can also collect in store.'},
   {q: 'What if you don’t have the part in stock?', a: 'Ask us anyway. We source parts we don’t carry so you don’t have to phone around.'},
   {q: 'What are your trading hours?', a: `${hoursText.join(', ')}. On Fridays we close over midday.`},
+  {q: 'Do you do mechanical repairs?', a: 'Yes, all types of mechanical repairs, from clutches and brakes to suspension, cooling and engine work. WhatsApp us your vehicle and the problem to book it in.'},
   {q: 'Do you do number plates?', a: 'Yes. Ask us when you visit or WhatsApp us first.'},
 ];
 

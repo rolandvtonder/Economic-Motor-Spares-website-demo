@@ -20,6 +20,7 @@ const LABEL: Record<Art, string> = {
   plate: 'South African number plate',
   van: 'Delivery van',
   search: 'Magnifying glass over a gear',
+  wrench: 'Spanner and screwdriver crossed',
 };
 
 function Drawing({kind}: {kind: Art}) {
@@ -140,6 +141,18 @@ function Drawing({kind}: {kind: Art}) {
           <circle cx="155" cy="118" r="15" />
           <path d="M10 62h28M18 80h24M6 98h34" stroke={RED} />
           <path d="M62 66h48" stroke={RED} />
+        </>
+      );
+    case 'wrench':
+      return (
+        <>
+          <path d="M58 132l58-58" strokeWidth="14" />
+          <path d="M58 132l58-58" strokeWidth="8" stroke="#fff" />
+          <path d="M116 74a26 26 0 1 0 22-36l-14 14 4 14 14 4 14-14a26 26 0 0 1-36 22" />
+          <circle cx="58" cy="132" r="4" fill={INK} />
+          <path d="M78 46l62 62" stroke={RED} strokeWidth="10" />
+          <path d="M140 108l20 20a8 8 0 0 1-11 11l-20-20" stroke={RED} />
+          <path d="M66 34l16 16-8 8-16-16z" fill={INK} />
         </>
       );
     case 'search':

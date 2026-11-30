@@ -29,7 +29,7 @@ export const routes: Route[] = [
     name: 'Home',
     title: 'Economic Motor Spares & Service Centre | Athlone, Cape Town',
     description:
-      'Car parts, batteries and accessories at 91 Belgravia Rd, Athlone. Honest advice, parts sourced for you and delivery across Cape Town. Call 083 696 7278.',
+      'Car parts and all types of mechanical repairs at 91 Belgravia Rd, Athlone. Honest advice, parts sourced for you and delivery. Call 083 696 7278.',
     Component: Home,
     changefreq: 'weekly',
     priority: 1,
@@ -67,9 +67,9 @@ export const routes: Route[] = [
   {
     path: '/service-centre/',
     name: 'Service centre',
-    title: 'Motor Spares Service Centre, Athlone | Economic Motor Spares',
+    title: 'Mechanical Repairs in Athlone, Cape Town | Economic Spares',
     description:
-      'Knowledgeable staff, honest advice and help finding the right part, plus sourcing, delivery, batteries and number plates on Belgravia Road, Athlone.',
+      'All types of mechanical repairs at 91 Belgravia Road, Athlone: clutches, brakes, suspension, cooling and engine work, with parts from our own counter.',
     Component: ServiceCentre,
     changefreq: 'monthly',
     priority: 0.8,

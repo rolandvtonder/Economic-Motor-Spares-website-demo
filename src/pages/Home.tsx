@@ -142,7 +142,7 @@ export function Home() {
               <h1 className="lg:col-span-2">
                 <span className="label fade-in mb-6 flex items-center gap-3 text-red-hi" style={v({'--i': 0})}>
                   <span className="h-px w-8 bg-current" aria-hidden />
-                  Motor spares &amp; service centre · {business.address.suburb}, {business.address.city}{' '}
+                  Motor spares &amp; mechanical repairs · {business.address.suburb}, {business.address.city}{' '}
                 </span>
                 <span className="display block text-[clamp(46px,min(7vw,10.5vh),128px)] drop-shadow-[0_4px_30px_rgb(0_0_0/0.4)] lg:whitespace-nowrap">
                   <span className="rise pl-[1.2em] max-sm:pl-0" style={v({'--i': 0})}>
@@ -158,7 +158,7 @@ export function Home() {
               </h1>
               <div>
                 <p className="lede fade-in max-w-[500px] text-white/85 lg:ml-[clamp(0px,9vw,150px)]" style={v({'--i': 3})}>
-                  Car parts, batteries and accessories for Toyota and every other popular make, with straight advice from people who know cars. Collect on Belgravia Road or have it delivered.
+                  Car parts and all types of mechanical repairs for Toyota and every other popular make, with straight advice from people who know cars. Collect on Belgravia Road or have it delivered.
                 </p>
                 <div className="fade-in mt-8 flex flex-wrap gap-3 lg:ml-[clamp(0px,9vw,150px)]" style={v({'--i': 4})}>
                   <WhatsAppButton />
@@ -458,7 +458,7 @@ function Panels() {
   const P = [
     {k: 'Motor', it: 'spares', href: link('/parts/'), bg: 'bg-red', fg: 'text-white', sub: 'text-white/85', body: 'Clutch kits, brakes, suspension, radiators, batteries, body parts and accessories for every popular make.'},
     {k: 'Fast', it: 'delivery', href: link('/delivery/'), bg: 'bg-paper', fg: 'text-ink', sub: 'text-ink/70', body: 'Pay by EFT and we deliver across Cape Town, or collect in store. Parts we don’t stock, we source.'},
-    {k: 'Service', it: 'centre', href: link('/service-centre/'), bg: 'bg-steel', fg: 'text-ink', sub: 'text-ink/70', body: 'Honest advice, help finding the right part, batteries and number plates on Belgravia Road.'},
+    {k: 'Service', it: 'centre', href: link('/service-centre/'), bg: 'bg-steel', fg: 'text-ink', sub: 'text-ink/70', body: 'All types of mechanical repairs, done with parts from our own counter, plus batteries and number plates.'},
   ];
 
   return (

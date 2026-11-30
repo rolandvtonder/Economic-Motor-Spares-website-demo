@@ -1,29 +1,61 @@
 /**
- * Placeholder brand mark: a slanted "E" on a signal-red tile, with speed
- * lines. Original artwork, drawn for this site. ⚠️ TODO: swap for the
- * client's own logo when they send it (keep the same props).
- * The same drawing lives in scripts/logo.svg for the favicon and share image.
+ * The client's logo, redrawn as SVG from their shop sticker: heavy slanted
+ * "ECONOMIC" lettering with a red stroke at its left edge, over a slanted red
+ * bar reading "MOTOR SPARES & MECHANICAL REPAIRS CENTRE".
+ *
+ * The lettering uses `currentColor`, so it is black on light grounds and
+ * white on the dark site (set with a text colour class). `textLength` pins
+ * every line to the same width whatever font finally renders.
+ * ⚠️ TODO: if the client has the original vector file, swap it in here and in
+ * scripts/images.mjs.
  */
-export function LogoMark({className = '', title}: {className?: string; title?: string}) {
+export function Logo({className = '', title = 'Economic Motor Spares & Mechanical Repairs Centre'}: {className?: string; title?: string}) {
   return (
-    <svg viewBox="0 0 64 64" className={className} role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} focusable={false}>
-      {title && <title>{title}</title>}
-      <rect x="1" y="1" width="62" height="62" rx="16" fill="#e3242b" />
-      <path d="M27 14h25l-2.6 7.5H35.6l-1.4 4.4h12.4l-2.5 7.2H31.8l-1.5 4.6H44l-2.6 7.5H16.4z" fill="#fff" />
-      <path d="M8 31h11M5 38h11M10 45h8" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+    <svg viewBox="0 0 600 150" className={className} role={title ? 'img' : undefined} aria-label={title || undefined} aria-hidden={title ? undefined : true} focusable={false}>
+      {/* red stroke down the left edge of the E, meeting the bar */}
+      <path d="M58 14h16L52 104H36z" fill="#e3242b" />
+      <text
+        x="68"
+        y="98"
+        fill="currentColor"
+        fontFamily="Anybody, 'Arial Black', Arial, sans-serif"
+        fontStyle="italic"
+        fontWeight="900"
+        fontSize="104"
+        textLength="515"
+        lengthAdjust="spacingAndGlyphs"
+        style={{fontVariationSettings: '"wdth" 112, "wght" 900'}}
+      >
+        ECONOMIC
+      </text>
+      {/* the slanted red bar with the strapline */}
+      <path d="M26 106h570l-7 38H18z" fill="#e3242b" />
+      <text
+        x="306"
+        y="134"
+        textAnchor="middle"
+        fill="#fff"
+        fontFamily="Anybody, Arial, sans-serif"
+        fontWeight="800"
+        fontSize="22"
+        textLength="540"
+        lengthAdjust="spacingAndGlyphs"
+        style={{fontVariationSettings: '"wdth" 100, "wght" 800'}}
+      >
+        MOTOR SPARES &amp; MECHANICAL REPAIRS CENTRE
+      </text>
     </svg>
   );
 }
 
-/** Mark + two-line wordmark, used in the header and footer. */
-export function Logo({tone = 'light', small = false}: {tone?: 'light' | 'dark'; small?: boolean}) {
+/** Compact square mark for small spaces: a slanted "E" over the red bar. */
+export function LogoMark({className = '', title}: {className?: string; title?: string}) {
   return (
-    <span className="flex items-center gap-3">
-      <LogoMark className={small ? 'size-11' : 'size-12 md:size-13'} />
-      <span className={`leading-none ${tone === 'dark' ? 'text-ink' : ''}`}>
-        <span className="display block text-[19px] italic">Economic</span>
-        <span className="label mt-1 block text-[10px] tracking-[0.14em] opacity-75">Motor spares &amp; service centre</span>
-      </span>
-    </span>
+    <svg viewBox="0 0 64 64" className={className} role={title ? 'img' : undefined} aria-label={title} aria-hidden={title ? undefined : true} focusable={false}>
+      <rect x="1" y="1" width="62" height="62" rx="14" fill="#fff" />
+      <path d="M17 10h6l-8 34H9z" fill="#e3242b" />
+      <path d="M26 10h28l-2 8H35l-1.2 5.2h13.6l-1.8 7.6H32l-1.4 5.6h15l-2 8H18.6z" fill="#111113" />
+      <path d="M8 48h50l-2 8H6z" fill="#e3242b" />
+    </svg>
   );
 }

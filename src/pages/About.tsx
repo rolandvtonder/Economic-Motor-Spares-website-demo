@@ -1,7 +1,7 @@
 import type {CSSProperties} from 'react';
 import {business, link, promises} from '../content';
 import {PageHero} from '../components/PageHero';
-import {LogoMark} from '../components/Logo';
+import {Logo} from '../components/Logo';
 import {CtaBand, Heading, TextLink} from '../components/Bits';
 
 /** ⚠️ TODO: add the shop's own story (when it opened, who runs it) once the
@@ -56,7 +56,9 @@ export function About() {
 
       <section className="bg-char px-5 py-24 md:px-10 md:py-28 xl:px-14">
         <div className="mx-auto grid max-w-[1500px] items-center gap-12 md:grid-cols-[auto_1fr]">
-          <LogoMark className="mx-auto size-40 md:size-52" title={`${business.name} logo`} />
+          <div className="mx-auto rounded-[28px] bg-white px-8 py-7 md:px-10 md:py-9">
+            <Logo className="h-24 w-auto text-ink md:h-28" />
+          </div>
           <div data-reveal style={{'--d': 1} as CSSProperties}>
             <p className="label text-red-hi">
               Rated {business.google.rating} on Google by {business.google.reviews} customers
