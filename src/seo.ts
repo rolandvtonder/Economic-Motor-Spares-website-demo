@@ -67,7 +67,6 @@ function businessNode() {
     openingHoursSpecification: openingHours(),
     contactPoint: [
       {'@type': 'ContactPoint', telephone: business.phone.tel, contactType: 'sales', areaServed: 'ZA', availableLanguage: ['en', 'af']},
-      {'@type': 'ContactPoint', telephone: business.landline.tel, contactType: 'customer service', areaServed: 'ZA'},
       {'@type': 'ContactPoint', telephone: `+${business.whatsapp.number}`, contactType: 'customer service', name: 'WhatsApp', areaServed: 'ZA'},
     ],
     ...(sameAs.length ? {sameAs} : {}),

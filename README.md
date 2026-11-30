@@ -20,8 +20,7 @@ Everything is in **`src/content.ts`**. Lines marked `⚠️ TODO` need your inpu
 | What | Status |
 |---|---|
 | **Client** | Economic Motor Spares & Service Centre, 91 Belgravia Rd, Athlone, 7764. The `media/` folder next to this project holds the *Observatory* shop's flyers and logo. That is a different business, and none of its material is used here |
-| Address, phones, map pin, hours, rating | ✅ From Google Maps and directories (28 Nov 2026): 083 696 7278 / 021 696 7278; Mon–Thu 9–5, Fri 9–12 & 2:30–5, Sat 9–2:30, Sun closed; 4.0 from 152 reviews. Ask the client to confirm |
-| `whatsapp` | ⚠️ Assumed to be 083 696 7278 |
+| Address, phone, map pin, hours, rating | ✅ Phone 083 696 7278 (also WhatsApp) confirmed by the client; the 021 landline is left off on request. From Google Maps: Mon–Thu 9–5, Fri 9–12 & 2:30–5, Sat 9–2:30, Sun closed; 4.0 from 152 reviews. Ask the client to confirm |
 | Logo | ✅ Redrawn from the shop sticker (`src/components/Logo.tsx`, `scripts/images.mjs`). Swap in the original vector file if the client has one |
 | Photos | ⚠️ Part drawings (`src/components/PartArt.tsx`) stand in until the client sends real shop photos |
 | `SITE_URL` | ⚠️ Placeholder domain |

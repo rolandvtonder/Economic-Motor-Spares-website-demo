@@ -365,15 +365,9 @@ export function Home() {
               </li>
               <li className="flex gap-4">
                 <Phone className="mt-1 shrink-0 text-red-hi" />
-                <span>
-                  <a href={tel} className="hover:text-red-hi">
-                    {business.phone.display}
-                  </a>
-                  <br />
-                  <a href={`tel:${business.landline.tel}`} className="hover:text-red-hi">
-                    {business.landline.display}
-                  </a>
-                </span>
+                <a href={tel} className="hover:text-red-hi">
+                  {business.phone.display}
+                </a>
               </li>
               <li className="flex gap-4">
                 <WhatsApp className="mt-1 shrink-0 text-red-hi" />

@@ -82,8 +82,7 @@ function QuoteForm() {
 export function Contact() {
   const rows = [
     {icon: Pin, k: 'Address', v: `${addressLine}, ${business.address.postalCode}`, href: mapsUrl, ext: true},
-    {icon: Phone, k: 'Cell', v: business.phone.display, href: tel},
-    {icon: Phone, k: 'Landline', v: business.landline.display, href: `tel:${business.landline.tel}`},
+    {icon: Phone, k: 'Phone', v: business.phone.display, href: tel},
     {icon: WhatsApp, k: 'WhatsApp', v: business.whatsapp.display, href: wa(), ext: true},
     ...(business.email ? [{icon: Mail, k: 'Email', v: business.email, href: `mailto:${business.email}`}] : []),
     {icon: Clock, k: 'Trading hours', v: hoursText.join(' · ')},
@@ -95,7 +94,7 @@ export function Contact() {
         crumbs={[{label: 'Home', href: link('/')}, {label: 'Contact', href: link('/contact/')}]}
         eyebrow="Contact & directions"
         lines={[{t: 'Find us on'}, {t: 'Belgravia Road,', i: true, red: true}, {t: 'Athlone.', i: true}]}
-        body={`${addressLine}. Call ${business.phone.display} or ${business.landline.display}, or WhatsApp us for stock, prices and delivery.`}
+        body={`${addressLine}. Call or WhatsApp ${business.phone.display} for stock, prices, delivery and repairs.`}
       />
 
       <section className="bg-ink px-5 py-24 md:px-10 md:py-32 xl:px-14">

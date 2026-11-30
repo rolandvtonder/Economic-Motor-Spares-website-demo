@@ -57,10 +57,6 @@ export function Footer() {
                 <Phone className="mt-0.5 size-[18px] shrink-0 text-red-hi" />
                 {business.phone.display}
               </a>
-              <a href={`tel:${business.landline.tel}`} className="flex gap-3 hover:text-white">
-                <Phone className="mt-0.5 size-[18px] shrink-0 text-red-hi" />
-                {business.landline.display}
-              </a>
               <a href={wa()} target="_blank" rel="noopener" className="flex gap-3 hover:text-white">
                 <WhatsApp className="mt-0.5 size-[18px] shrink-0 text-red-hi" />
                 {business.whatsapp.display}

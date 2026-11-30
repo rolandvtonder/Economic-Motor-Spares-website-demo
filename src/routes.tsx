@@ -89,7 +89,7 @@ export const routes: Route[] = [
     name: 'Contact',
     title: 'Contact & Directions: 91 Belgravia Rd, Athlone | Economic',
     description:
-      'Visit Economic Motor Spares & Service Centre at 91 Belgravia Road, Athlone, Cape Town. Call 083 696 7278 or 021 696 7278, or WhatsApp for stock and prices.',
+      'Visit Economic Motor Spares & Service Centre at 91 Belgravia Road, Athlone, Cape Town. Call or WhatsApp 083 696 7278 for parts, prices and repairs.',
     Component: Contact,
     changefreq: 'yearly',
     priority: 0.7,

@@ -26,10 +26,9 @@ export const business = {
   tagline: 'Right part. Honest advice. Delivered.',
   /** ✅ Confirmed: on the shop's own sticker, and the Google Maps listing. */
   phone: {display: '083 696 7278', tel: '+27836967278'},
-  /** Directory listings (Yellosa, NearFinder) give this landline; it is not on
-      the shop's sticker. ⚠️ TODO: confirm it still works. */
-  landline: {display: '021 696 7278', tel: '+27216967278'},
-  /** ⚠️ TODO: assumed to be the cell number above. Confirm the WhatsApp line. */
+  /** ✅ Confirmed by the client: the same number is on WhatsApp. (Old
+      directory listings also show a 021 landline; the client asked to leave
+      it off the site.) */
   whatsapp: {display: '083 696 7278', number: '27836967278'},
   /** ⚠️ TODO: no public email found online. Hidden while null. */
   email: null as string | null,
@@ -206,7 +205,7 @@ export const deals: Deal[] = [];
 
 export const faqs = [
   {q: 'Where is Economic Motor Spares?', a: `We’re at ${addressLine}, a short drive from Rondebosch East, Crawford, Gatesville, Rylands, Lansdowne and Bridgetown.`},
-  {q: 'How do I check if you have my part?', a: `WhatsApp ${business.whatsapp.display} with your make, model, year and engine (or a photo of the old part) and we’ll confirm stock and price. You can also call ${business.phone.display} or ${business.landline.display}.`},
+  {q: 'How do I check if you have my part?', a: `WhatsApp ${business.whatsapp.display} with your make, model, year and engine (or a photo of the old part) and we’ll confirm stock and price. You can also call ${business.phone.display}.`},
   {q: 'Do you deliver?', a: 'Yes. Pay by EFT and we deliver across Cape Town to your home, work or mechanic. You can also collect in store.'},
   {q: 'What if you don’t have the part in stock?', a: 'Ask us anyway. We source parts we don’t carry so you don’t have to phone around.'},
   {q: 'What are your trading hours?', a: `${hoursText.join(', ')}. On Fridays we close over midday.`},
